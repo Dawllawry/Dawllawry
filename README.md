@@ -1,10 +1,42 @@
-<img width="1920" height="1807" alt="Filter2 - Edited (4)" src="https://github.com/user-attachments/assets/d7b3340f-415f-4637-b4ed-018b3a926e13" />
+<div>
+<img src="https://github.com/user-attachments/assets/8cd53d8f-a407-4c33-bb95-63c2ce1823a8" />
+</div>
+
+ <div align="center">
+
+$\LARGE\text{\color{#A8B86B}"𝒯hat answer will suffice, }$ $\LARGE\text{\color{#9BC8C0}𝓂y 𝓁ord."}$
+
+</div>
+
+</div>
+  <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dawllawry&style=plastic&color=A8B86B&label=Clearing%20the%20Path%2C%20My%20Lord.">
+</p>
+  <img width="1768" height="671" alt="image" src="https://github.com/user-attachments/assets/e25feb48-ce45-423d-a2f0-2b4040abf5e4" />
+<div align="center">
+
+<div><div align="center">
+
+<div align="center">
+
+$\Huge\text{\color{#8FD6A3}天九星}$
+
+</div>
+</div>
+
+<div align="center">
+
+<div align="center">
+
+$\text{\color{#E8A8C4}𝔽𝕣𝕖𝕖𝕝𝕪 𝕔+𝕙 \qquad 𝕕𝕟𝕚 : 𝕝𝕔𝕓𝟚𝟙, 𝕝𝕔𝕓𝟟𝟠 \qquad ♡𝔽}$
+
+</div>
+   <table> 
+<td bgcolor="red">
+<img src="https://github.com/user-attachments/assets/6a3b8eec-a2e0-4705-9806-31d1a6e14706">
+
+</td> 
+</tr> 
+</table> 
 
 
-
-   
-   
-   
-   𝐓𝐡𝐚𝐧𝐤𝐬 𝐟𝐨𝐫 𝐦𝐚𝐤𝐢𝐧𝐠 𝐢𝐭 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐰𝐚𝐲 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐧𝐝
-(𝐇𝐨𝐧𝐞𝐬𝐭𝐥𝐲, 𝐭𝐡𝐞 𝐚𝐦𝐨𝐮𝐧𝐭 𝐨𝐟 𝐬𝐮𝐟𝐟𝐞𝐫𝐢𝐧𝐠 𝐈 𝐰𝐞𝐧𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐨 𝐠𝐞𝐭 𝐭𝐡𝐢𝐬 𝐩𝐢𝐜𝐭𝐮𝐫𝐞 𝐥𝐨𝐨𝐤𝐢𝐧𝐠 𝐝𝐞𝐜𝐞𝐧𝐭 𝐢𝐬 𝐢𝐧𝐬𝐚𝐧𝐞.)            
-( •̯́ ₃ •̯̀)
