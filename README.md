@@ -1,42 +1,22 @@
-<div>
-<img src="https://github.com/user-attachments/assets/8cd53d8f-a407-4c33-bb95-63c2ce1823a8" />
-</div>
-
- <div align="center">
-
-$\LARGE\text{\color{#A8B86B}"𝒯hat answer will suffice, }$ $\LARGE\text{\color{#9BC8C0}𝓂y 𝓁ord."}$
-
-</div>
-
-</div>
-  <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dawllawry&style=plastic&color=A8B86B&label=Clearing%20the%20Path%2C%20My%20Lord.">
-</p>
-  <img width="1768" height="671" alt="image" src="https://github.com/user-attachments/assets/e25feb48-ce45-423d-a2f0-2b4040abf5e4" />
-<div align="center">
-
-<div><div align="center">
+<p align="center">
+  <img src="https://api.visitorbadge.io/api/visitors?path=Dawllawry&label=%E2%9A%93%EF%B8%8E%20Harpooneers&labelColor=%23B8F3E5&countColor=%23F2E8D5">
+</p
 
 <div align="center">
-
-$\Huge\text{\color{#8FD6A3}天九星}$
-
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1200&color=91D8D0&center=true&vCenter=true&width=1000&lines=All%20hands%2C%20heed%20my%20command%21%20%E2%80%A6%20Our%20finest%20hour%20is%20upon%20us%21%20Tonight%2C%20we%20hunt%20the%20Whale%21%3BTonight%2C%20we%20hunt%20the%20All-Withering%20Crimson%20Whale%21" alt="Ishmael's quote" />
+  </a>
 </div>
-</div>
+<img src="https://github.com/user-attachments/assets/e76365ee-ee88-448d-8773-f66a8b3c0038" />
 
-<div align="center">
+<img align="left"
+     src="https://github.com/user-attachments/assets/4a56f46e-f021-4a28-9b2a-30b9e864cc3e"
+     width="400">
+<img align="right"
+     src="https://github.com/user-attachments/assets/cfe82901-bcc4-4761-8007-fdaeead2e167"
+     width="500">
+     
 
-<div align="center">
-
-$\text{\color{#E8A8C4}𝔽𝕣𝕖𝕖𝕝𝕪 𝕔+𝕙 \qquad 𝕕𝕟𝕚 : 𝕝𝕔𝕓𝟚𝟙, 𝕝𝕔𝕓𝟟𝟠 \qquad ♡𝔽}$
-
-</div>
-   <table> 
-<td bgcolor="red">
-<img src="https://github.com/user-attachments/assets/6a3b8eec-a2e0-4705-9806-31d1a6e14706">
-
-</td> 
-</tr> 
-</table> 
+    
 
 
