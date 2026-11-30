@@ -14,7 +14,7 @@
      width="350">
 <img align="right"
      src="https://github.com/user-attachments/assets/cfe82901-bcc4-4761-8007-fdaeead2e167"
-     width="500">
+     width="400">
      
 
     
