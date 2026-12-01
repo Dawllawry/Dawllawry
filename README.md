@@ -11,10 +11,10 @@
 
 <img align="left"
      src="https://github.com/user-attachments/assets/4a56f46e-f021-4a28-9b2a-30b9e864cc3e"
-     width="300">
+     width="200">
 <img align="right"
      src="https://github.com/user-attachments/assets/cfe82901-bcc4-4761-8007-fdaeead2e167"
-     width="200">
+     width="300">
      
 
     
