@@ -11,10 +11,10 @@ not finish
 </div>
 <img src="https://github.com/user-attachments/assets/e76365ee-ee88-448d-8773-f66a8b3c0038" />
 
-<img align="left"
+<img align="center"
      src="https://github.com/user-attachments/assets/7a2b525e-9fe5-4c05-8fd9-bd5f815abca5"
      width="400">
-<img align="right"
+<img align="center"
      src="https://github.com/user-attachments/assets/cfe82901-bcc4-4761-8007-fdaeead2e167"
      width="300">
      
