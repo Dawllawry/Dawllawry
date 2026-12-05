@@ -1,52 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="220" height="170" viewBox="0 0 220 170">
+     width="220" height="150" viewBox="0 0 220 150">
 
-  <!-- Nền tem -->
-  <rect width="220" height="170" fill="#F3EBDD"/>
+  <rect width="220" height="150" fill="#F3EBDD"/>
 
-  <!-- Ảnh -->
-  <image
-    x="12" y="12"
-    width="196" height="146"
-    xlink:href="https://github.com/user-attachments/assets/be79fea6-7dbf-440d-8df3-b7fd65a6868f"
-    preserveAspectRatio="xMidYMid slice"/>
+  <path d="
+    M 10,0
+    H 210
+    V 150
+    H 10
+    Z"
+    fill="none" stroke="#D8CBB7" stroke-width="1.5"/>
 
-  <!-- Lỗ răng cưa phía trên và dưới -->
-  <g fill="#F3EBDD">
-    <circle cx="22" cy="12" r="5"/>
-    <circle cx="44" cy="12" r="5"/>
-    <circle cx="66" cy="12" r="5"/>
-    <circle cx="88" cy="12" r="5"/>
-    <circle cx="110" cy="12" r="5"/>
-    <circle cx="132" cy="12" r="5"/>
-    <circle cx="154" cy="12" r="5"/>
-    <circle cx="176" cy="12" r="5"/>
-    <circle cx="198" cy="12" r="5"/>
+  <g fill="#FFFFFF">
+    <circle cx="10" cy="0" r="5"/>
+    <circle cx="32" cy="0" r="5"/>
+    <circle cx="54" cy="0" r="5"/>
+    <circle cx="76" cy="0" r="5"/>
+    <circle cx="98" cy="0" r="5"/>
+    <circle cx="120" cy="0" r="5"/>
+    <circle cx="142" cy="0" r="5"/>
+    <circle cx="164" cy="0" r="5"/>
+    <circle cx="186" cy="0" r="5"/>
+    <circle cx="208" cy="0" r="5"/>
 
-    <circle cx="22" cy="158" r="5"/>
-    <circle cx="44" cy="158" r="5"/>
-    <circle cx="66" cy="158" r="5"/>
-    <circle cx="88" cy="158" r="5"/>
-    <circle cx="110" cy="158" r="5"/>
-    <circle cx="132" cy="158" r="5"/>
-    <circle cx="154" cy="158" r="5"/>
-    <circle cx="176" cy="158" r="5"/>
-    <circle cx="198" cy="158" r="5"/>
+    <circle cx="10" cy="150" r="5"/>
+    <circle cx="32" cy="150" r="5"/>
+    <circle cx="54" cy="150" r="5"/>
+    <circle cx="76" cy="150" r="5"/>
+    <circle cx="98" cy="150" r="5"/>
+    <circle cx="120" cy="150" r="5"/>
+    <circle cx="142" cy="150" r="5"/>
+    <circle cx="164" cy="150" r="5"/>
+    <circle cx="186" cy="150" r="5"/>
+    <circle cx="208" cy="150" r="5"/>
 
-    <!-- Hai cạnh bên -->
-    <circle cx="12" cy="34" r="5"/>
-    <circle cx="12" cy="56" r="5"/>
-    <circle cx="12" cy="78" r="5"/>
-    <circle cx="12" cy="100" r="5"/>
-    <circle cx="12" cy="122" r="5"/>
-    <circle cx="12" cy="144" r="5"/>
+    <circle cx="0" cy="15" r="5"/>
+    <circle cx="0" cy="37" r="5"/>
+    <circle cx="0" cy="59" r="5"/>
+    <circle cx="0" cy="81" r="5"/>
+    <circle cx="0" cy="103" r="5"/>
+    <circle cx="0" cy="125" r="5"/>
 
-    <circle cx="208" cy="34" r="5"/>
-    <circle cx="208" cy="56" r="5"/>
-    <circle cx="208" cy="78" r="5"/>
-    <circle cx="208" cy="100" r="5"/>
-    <circle cx="208" cy="122" r="5"/>
-    <circle cx="208" cy="144" r="5"/>
+    <circle cx="220" cy="15" r="5"/>
+    <circle cx="220" cy="37" r="5"/>
+    <circle cx="220" cy="59" r="5"/>
+    <circle cx="220" cy="81" r="5"/>
+    <circle cx="220" cy="103" r="5"/>
+    <circle cx="220" cy="125" r="5"/>
   </g>
 </svg>
