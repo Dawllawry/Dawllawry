@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="220" height="170" viewBox="0 0 220 170">
+
+  <!-- Nền tem -->
+  <rect width="220" height="170" fill="#F3EBDD"/>
+
+  <!-- Ảnh -->
+  <image
+    x="12" y="12"
+    width="196" height="146"
+    xlink:href="https://github.com/user-attachments/assets/be79fea6-7dbf-440d-8df3-b7fd65a6868f"
+    preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Lỗ răng cưa phía trên và dưới -->
+  <g fill="#F3EBDD">
+    <circle cx="22" cy="12" r="5"/>
+    <circle cx="44" cy="12" r="5"/>
+    <circle cx="66" cy="12" r="5"/>
+    <circle cx="88" cy="12" r="5"/>
+    <circle cx="110" cy="12" r="5"/>
+    <circle cx="132" cy="12" r="5"/>
+    <circle cx="154" cy="12" r="5"/>
+    <circle cx="176" cy="12" r="5"/>
+    <circle cx="198" cy="12" r="5"/>
+
+    <circle cx="22" cy="158" r="5"/>
+    <circle cx="44" cy="158" r="5"/>
+    <circle cx="66" cy="158" r="5"/>
+    <circle cx="88" cy="158" r="5"/>
+    <circle cx="110" cy="158" r="5"/>
+    <circle cx="132" cy="158" r="5"/>
+    <circle cx="154" cy="158" r="5"/>
+    <circle cx="176" cy="158" r="5"/>
+    <circle cx="198" cy="158" r="5"/>
+
+    <!-- Hai cạnh bên -->
+    <circle cx="12" cy="34" r="5"/>
+    <circle cx="12" cy="56" r="5"/>
+    <circle cx="12" cy="78" r="5"/>
+    <circle cx="12" cy="100" r="5"/>
+    <circle cx="12" cy="122" r="5"/>
+    <circle cx="12" cy="144" r="5"/>
+
+    <circle cx="208" cy="34" r="5"/>
+    <circle cx="208" cy="56" r="5"/>
+    <circle cx="208" cy="78" r="5"/>
+    <circle cx="208" cy="100" r="5"/>
+    <circle cx="208" cy="122" r="5"/>
+    <circle cx="208" cy="144" r="5"/>
+  </g>
+</svg>
